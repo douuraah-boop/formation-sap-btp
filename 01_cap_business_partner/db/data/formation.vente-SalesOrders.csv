@@ -1,0 +1,3 @@
+SalesOrder;SalesOrderType;SoldToParty_BusinessPartner;TransactionCurrency;TotalNetAmount;OverallSDProcessStatus
+5000001;OR;1000001;EUR;1250.00;A
+5000002;OR;1000002;EUR;480.50;C
