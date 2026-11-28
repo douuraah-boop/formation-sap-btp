@@ -4,6 +4,15 @@ Développeur Salesforce certifié, je construis un profil d'**architecte d'inté
 
 *Salesforce certified developer building an integration profile on SAP BTP. This repository tracks my hands-on progress with SAP CAP, lesson by lesson, with tested code.*
 
+## Badges SAP
+
+Badges officiels délivrés par SAP Learning, vérifiables en cliquant sur l'image.
+
+| Badge | Cours | Niveau |
+|---|---|---|
+| <a href="https://badger.learning.sap.com/verify/xameg-nyfet-luced-tavas-rypig"><img src="badges/sap-integration-suite-overview.png" alt="Badge SAP Integration Suite Overview" width="110"></a> | [SAP Integration Suite Overview](https://badger.learning.sap.com/verify/xameg-nyfet-luced-tavas-rypig) (CLD900) : stratégie d'intégration, API Management, Cloud Integration, Event Mesh | Intermédiaire |
+| <a href="https://badger.learning.sap.com/verify/xuryh-varuc-dupec-devin-gylif"><img src="badges/exploring-sap-platform-capabilities.png" alt="Badge Exploring SAP Platform Capabilities" width="110"></a> | [Exploring SAP Platform Capabilities](https://badger.learning.sap.com/verify/xuryh-varuc-dupec-devin-gylif) (BTP100) : architecture SAP BTP, services, développement, IA et données, sécurité | Débutant |
+
 ## Les leçons
 
 | # | Projet | Ce qu'il montre | Tests |
