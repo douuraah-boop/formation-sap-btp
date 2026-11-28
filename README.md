@@ -22,6 +22,7 @@ Badges officiels délivrés par SAP Learning, vérifiables en cliquant sur l'ima
 | 3 | [`03_cap_evenements_business_partner`](03_cap_evenements_business_partner) | Abonnement aux événements métier S/4HANA (`BusinessPartner.Changed`) : relecture par l'API, mise à jour idempotente des contrats, prêt pour SAP Event Mesh | 13 |
 | 4 | [`04_cap_droits`](04_cap_droits) | Droits d'accès : connexion obligatoire, rôles avec `@restrict`, restriction par enregistrement, règle métier liée au rôle, utilisateurs simulés | 23 |
 | 5 | [`05_cap_concurrence_et_traductions`](05_cap_concurrence_et_traductions) | Sans JavaScript : ETag contre les modifications concurrentes (428, 412), données traduites, listes de codes, intégrité des associations | 11 |
+| 6 | [`06_cpi_scripts_groovy`](06_cpi_scripts_groovy) | Cloud Integration : scripts Groovy d'iFlow (événement S/4HANA, commande S/4HANA vers Salesforce) testés en local | 9 |
 
 Chaque projet se lance avec `npm install`, `npm test` et `npm run watch`.
 
