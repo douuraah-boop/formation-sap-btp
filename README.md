@@ -11,6 +11,7 @@ Développeur Salesforce certifié, je construis un profil d'**architecte d'inté
 | 1 | [`01_cap_business_partner`](01_cap_business_partner) | Service OData V4 CAP sur le modèle des commandes de vente S/4HANA : modèle CDS, action liée, règles métier, total calculé côté serveur | 13 |
 | 2 | [`02_cap_api_business_partner`](02_cap_api_business_partner) | Consommation de l'API standard S/4HANA `API_BUSINESS_PARTNER` (OData V2) : import du contrat, projection distante, contrôle du client, gestion de panne, simulation locale et bac à sable SAP | 11 |
 | 3 | [`03_cap_evenements_business_partner`](03_cap_evenements_business_partner) | Abonnement aux événements métier S/4HANA (`BusinessPartner.Changed`) : relecture par l'API, mise à jour idempotente des contrats, prêt pour SAP Event Mesh | 13 |
+| 4 | [`04_cap_droits`](04_cap_droits) | Droits d'accès : connexion obligatoire, rôles avec `@restrict`, restriction par enregistrement, règle métier liée au rôle, utilisateurs simulés | 23 |
 
 Chaque projet se lance avec `npm install`, `npm test` et `npm run watch`.
 

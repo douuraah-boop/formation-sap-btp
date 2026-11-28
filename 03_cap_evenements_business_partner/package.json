@@ -1,7 +1,7 @@
 {
   "name": "03_cap_evenements_business_partner",
   "version": "1.0.0",
-  "description": "Formation CAP : consommer l'API S/4HANA API_BUSINESS_PARTNER, simulée en local puis en bac à sable SAP",
+  "description": "Formation CAP : abonnement aux événements métier S/4HANA BusinessPartner.Changed",
   "private": true,
   "scripts": {
     "start": "cds-serve",
