@@ -1,0 +1,5 @@
+BusinessPartner;BusinessPartnerCategory;BusinessPartnerFullName;OrganizationBPName1;FirstName;LastName;SearchTerm1;BusinessPartnerIsBlocked
+1000101;2;Boulangerie du Port;Boulangerie du Port;;;BOULPORT;false
+1000102;2;Atelier Mécanique Lefèvre;Atelier Mécanique Lefèvre;;;ATELEF;false
+1000103;2;Serres Horticoles Dubois;Serres Horticoles Dubois;;;SERDUB;true
+1000104;1;Camille Martin;;Camille;Martin;CMARTIN;false
