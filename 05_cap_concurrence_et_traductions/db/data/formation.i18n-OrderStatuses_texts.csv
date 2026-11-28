@@ -1,0 +1,4 @@
+code;locale;name;descr
+A;fr;Ouverte;Commande créée, pas encore traitée
+B;fr;En cours;Commande en cours de traitement
+C;fr;Terminée;Commande livrée et clôturée

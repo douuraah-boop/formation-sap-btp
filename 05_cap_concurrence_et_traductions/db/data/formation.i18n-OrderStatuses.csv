@@ -1,0 +1,4 @@
+code;name;descr
+A;Open;Order created, not processed yet
+B;In process;Order being processed
+C;Completed;Order delivered and closed
